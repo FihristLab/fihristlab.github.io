@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="refresh" content="2;url=https://play.google.com/store/apps/details?id=com.yusuf.kelime_oyunu">
   <title>Bil Bakalım: Kelime Oyunu - Yönlendiriliyor...</title>
   <style>
     body {
@@ -27,17 +28,8 @@
       max-width: 360px;
       width: 100%;
     }
-    h1 {
-      font-size: 22px;
-      margin: 0 0 10px;
-      color: #f4d35e;
-    }
-    p {
-      font-size: 15px;
-      line-height: 1.5;
-      margin: 0 0 24px;
-      color: #e6f2ed;
-    }
+    h1 { font-size: 22px; margin: 0 0 10px; color: #f4d35e; }
+    p { font-size: 15px; line-height: 1.5; margin: 0 0 24px; color: #e6f2ed; }
     .btn {
       display: inline-block;
       background: linear-gradient(135deg, #d4af37, #f4d35e);
@@ -48,40 +40,17 @@
       border-radius: 10px;
       font-size: 16px;
     }
-    .brand {
-      margin-top: 20px;
-      font-size: 12px;
-      opacity: 0.75;
-      letter-spacing: 1px;
-    }
+    .brand { margin-top: 20px; font-size: 12px; opacity: 0.75; letter-spacing: 1px; }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>Bil Bakalım: Kelime Oyunu</h1>
-    <p>Google Play Store açılıyor...<br>2 saniye içinde otomatik yönlendirileceksiniz.</p>
-    <a id="play-btn" class="btn" href="https://play.google.com/store/apps/details?id=com.yusuf.kelime_oyunu">
+    <p>Google Play Store açılıyor...<br>Otomatik açılmazsa aşağıdaki butona dokun.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.yusuf.kelime_oyunu">
       Google Play'de İndir
     </a>
     <div class="brand">FİHRİST LAB</div>
   </div>
-
-  <script>
-    (function () {
-      const packageId = "com.yusuf.kelime_oyunu";
-      const webUrl = "https://play.google.com/store/apps/details?id=" + packageId;
-      const intentUrl = "intent://details?id=" + packageId + "#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(webUrl) + ";end";
-      const isAndroid = /Android/i.test(navigator.userAgent);
-
-      const btn = document.getElementById("play-btn");
-      if (isAndroid) {
-        btn.href = intentUrl;
-      }
-
-      setTimeout(function () {
-        window.location.href = isAndroid ? intentUrl : webUrl;
-      }, 2000);
-    })();
-  </script>
 </body>
 </html>
